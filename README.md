@@ -22,9 +22,9 @@ This GitHub is my lab notebook: projects I build, things I break and fix, and wh
 
 ### 📂 Featured work
 
+- AVRoomie: a 3D conference-room planner for AV techs. Pick the right video bar, see the room, and get the parts list and schematic.
 - **[pereira-abierta](https://github.com/yonty00/pereira-abierta)**: helps people in Pereira, Colombia find open local businesses after an emergency. A self-hosted full-stack app (PocketBase · Caddy · Cloudflare Tunnel), hardened as a cybersecurity project.
 - **Hack The Box labs**: my write-ups and progress through the Starting Point tiers, as I build hands-on offensive-security skills.
-
 ---
 
 ### 🎓 Certifications & training
